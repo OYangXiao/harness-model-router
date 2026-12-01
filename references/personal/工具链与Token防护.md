@@ -36,7 +36,7 @@ dsh --profile headless --permission-mode danger-full-access --approval-policy ne
 ab-run "任务描述" [标记名]
 
 # 豆包 / CodeBuddy（限额，先探针）
-probe-quota
+直接访问目标模型；失败时记录当前会话
 
 # 调用 agy（仅人类手动）
 ask-agy "任务"
@@ -94,7 +94,7 @@ finalText.length > MAX_OUTPUT_CHARS
 
 ```bash
 # 豆包 / CodeBuddy 探针
-probe-quota
+直接访问目标模型；失败时记录当前会话
 
 # 状态三态：
 available    → 正常使用
