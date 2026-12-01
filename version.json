@@ -1,10 +1,10 @@
 {
   "id": "harness-model-router",
   "name": "Harness Model Router",
-  "version": "0.4.3",
+  "version": "0.4.4",
   "description": "探测、去重与按任务分配本机 Harness 模型",
   "entry": "SKILL.md",
   "schemaVersion": 1,
-  "releasedAt": "2026-12-01T10:45:19Z",
-  "contentSha256": "ba5c8a13b93d1f1dcf0118abe911eff94253006604e9cdf14f0d9e47ca4c0789"
+  "releasedAt": "2026-12-01T10:53:28Z",
+  "contentSha256": "024ff23fd380505cb2bf9251db4ddb3a343dd8f180792428d4dbff4919aa16bd"
 }
