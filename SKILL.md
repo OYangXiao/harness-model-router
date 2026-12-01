@@ -69,16 +69,18 @@ not_installed / not_logged_in / listed / quota_unknown / quota_limited / verifie
 
 ### 第二步：读取角色目录
 
-有现成规则时先读取：
+有现成规则时先读取**本仓库自身的**规则文件：
 
 ```
-本仓库 AGENTS.md
-docs/technical/MODEL_ROLES.md
-docs/technical/EXTERNAL_MODELS.md
-docs/technical/SCAFFOLDING.md
+references/personal/模型角色.md
+references/personal/外部模型目录.md
+references/personal/社区评价.md
+references/personal/工具链与Token防护.md
 ```
 
-它们只提供初始路由参考；当前机器的可用性仍以探测为准。
+**本仓库是这些规则的权威来源。** 使用本 Agent 的项目不应再复制维护同一套模型规则；项目里可以写项目特定的任务偏好，但不得覆盖这里的通用层级。
+
+这些规则只提供初始路由参考；当前机器的可用性仍以探测为准。
 
 ### 第三步：去重与替代
 
