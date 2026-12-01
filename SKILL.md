@@ -8,6 +8,25 @@ version: 0.1.0
 
 为产品设计、研究、编码等其他 Agent 提供**当前机器真实可用**的模型清单与调用建议。
 
+## 何时读取本文之外的规则
+
+本文件只覆盖**探测与选模型**。当任务需要多 Agent 协作、并行派发或控制成本时，必须先读下表对应文档——
+否则最容易踩的坑（Token 爆炸、子 Agent 无限套娃）不会出现在你的视野里。
+
+| 你要做的事 | 必读 |
+|---|---|
+| 把复杂任务拆给多个子 Agent 并行执行 | [references/personal/模型角色.md](references/personal/模型角色.md)（总导演 / 主实施 / low 的角色边界） |
+| 防止子 Agent 回传过程导致上下文爆炸 | [references/personal/工具链与Token防护.md](references/personal/工具链与Token防护.md)（四道机制） |
+| 判断两个模型入口是否重复、该保留哪个 | [references/routing-rules.md](references/routing-rules.md) |
+
+### 多 Agent 协作的三条硬约束
+
+1. **总导演不自己干活。** 派发、汇总、取舍；一旦它开始实现细节，就失去全局视野。
+2. **只回传 RESULT 区块。** 子 Agent 的过程文本落盘，不进入上层上下文。
+3. **`AGENT_DEPTH` 不放开。** 默认上限 1，子 Agent 不得反向调用付费模型。
+
+完整的调度架构（分工图、并行/串行判断、四道防护机制）见仓库 [README.md](README.md)。
+
 ## 原则
 
 1. **先探测，后建议。** 不把某台机器的模型 ID 和配额当成所有机器的默认事实。
