@@ -14,6 +14,9 @@ python3 scripts/probe-harness.py --write
 
 - [SKILL.md](SKILL.md)：完整使用规则
 - [references/routing-rules.md](references/routing-rules.md)：去重、按需选择与证据等级
+- **[个人模型定位](references/personal/模型角色.md)**：用户个人确认的模型层级与使用规则
+- [外部模型目录](references/personal/外部模型目录.md)：已去重的外部模型角色与评价
+- [工具链与 Token 防护](references/personal/工具链与Token防护.md)：调用方式与防消耗机制
 
 ## 版本与同步
 
@@ -24,8 +27,12 @@ python3 scripts/probe-harness.py --write
 使用共享同步器：
 
 ```bash
-python3 sync-agents.py check-github OYangXiao/harness-model-router \
+./sync-agents.sh check-github OYangXiao/harness-model-router \
   --target ~/.harness-agents/skills/harness-model-router
-python3 sync-agents.py install-github OYangXiao/harness-model-router \
+./sync-agents.sh install-github OYangXiao/harness-model-router \
   --target ~/.harness-agents/skills/harness-model-router
 ```
+
+## 依赖
+
+同步与发布只需要 **gh（已登录）+ git + Bash**，不需要 Python。

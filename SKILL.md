@@ -138,3 +138,15 @@ python3 <skill-dir>/scripts/probe-harness.py --write
 不要修改其他 Agent 的业务结论，只提供模型选择和路由依据。
 
 详细模型语义与评价原则见 `references/routing-rules.md`。
+
+## 个人模型定位（当前用户环境）
+
+本仓库保留用户个人已确认的模型定位，不仅提供通用探测规则：
+
+```
+references/personal/模型角色.md           免费主力、付费层级、降级与成本红线
+references/personal/外部模型目录.md       外部模型去重、角色、公开评价与实测表现
+references/personal/工具链与Token防护.md  调用命令、会话复用与 Token 防护
+```
+
+这些文件是**用户个人偏好与经验**，不是所有机器的默认事实。换机器时仍须先探测实际渠道与可用性；探测结果不得自动推翻个人层级，除非用户明确要求。
